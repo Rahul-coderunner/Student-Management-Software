@@ -1,0 +1,8 @@
+{
+  "name": "varkari-student-management",
+  "version": "1.0.0",
+  "description": "Varkari Student Management System",
+  "scripts": {
+    "dev": "npx -y http-server -p 3000"
+  }
+}
